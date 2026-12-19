@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GroceryStore",
+            "request": "launch",
+            "mainClass": "com.grocery.app.Main",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
